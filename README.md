@@ -24,4 +24,3 @@ Before deploying, ensure you have the following configured:
 ### Step-by-Step Deployment
 1. Clone this repository to your local development environment.
 2. Review and configure the custom setup scripts located in the root directory.
-3. Follow the infrastructure execution plan detailed in the walkthrough guide below.
